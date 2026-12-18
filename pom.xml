@@ -72,7 +72,7 @@
         <maven.compiler.source>1.8</maven.compiler.source>
 
         <!-- maven-enforcer-plugin -->
-        <maven.min.version>3.0.1</maven.min.version>
+        <maven.min.version>3.2.5</maven.min.version>
         <jdk.min.version>${maven.compiler.source}</jdk.min.version>
 
         <!-- findbugs-maven-plugin -->
@@ -142,7 +142,7 @@
         <mavenDeployPluginVersion>2.8.2</mavenDeployPluginVersion>
 
         <!-- maven-install-plugin http://maven.apache.org/plugins/maven-install-plugin/ -->
-        <mavenInstallPluginVersion>2.5.2</mavenInstallPluginVersion>
+        <mavenInstallPluginVersion>3.1.1</mavenInstallPluginVersion>
 
         <!-- maven-scm-plugin http://maven.apache.org/plugins/maven-scm-plugin/ -->
         <mavenSCMPluginVersion>1.9.4</mavenSCMPluginVersion>
